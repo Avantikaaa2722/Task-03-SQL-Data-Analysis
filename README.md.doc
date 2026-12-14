@@ -1,0 +1,62 @@
+E-Commerce Data Analysis using SQL
+
+About the Project
+
+This project focuses on analysing e-commerce data using SQL and PostgreSQL. It explores customer information, product details, orders, and order items to understand sales and revenue patterns.
+
+Internship
+
+Elevate Labs – Data Analyst Internship
+
+Objectives
+
+- Understand and analyse relational database tables.
+- Retrieve and filter data using SQL.
+- Combine data using SQL JOINs.
+- Calculate sales and revenue using aggregate functions.
+- Analyse data using subqueries and views.
+- Understand indexes and query execution plans.
+
+Database Tables
+
+1. "customerss" – Customer details.
+2. "productss" – Product information.
+3. "orderss" – Order details.
+4. "order_itemss" – Products and quantities in each order.
+
+SQL Concepts Covered
+
+- SELECT, WHERE and ORDER BY
+- INNER JOIN, LEFT JOIN and RIGHT JOIN
+- SUM(), AVG() and COUNT()
+- GROUP BY
+- Subqueries
+- SQL Views
+- Indexes
+- EXPLAIN and EXPLAIN ANALYZE
+
+Tools Used
+
+- PostgreSQL 17
+- pgAdmin 4
+- Visual Studio Code
+- Git and GitHub
+
+Project Structure
+
+Task_03_SQL_Data_Analysis/
+│
+├── sql/
+│   └── ecommerce_analysis.sql
+│
+├── screenshots/
+│
+└── README.md
+
+Learning Outcomes
+
+Through this project, I gained practical experience in writing SQL queries, analysing relational data, calculating revenue, creating views and indexes, and understanding query execution plans.
+
+Author
+
+Created as part of the Elevate Labs Data Analyst Internship.
